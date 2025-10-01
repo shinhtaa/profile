@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    
+}
+
+#header {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.profil {
+    width: 500;
+    text-align: center;
+    color: white;
+}
+
+.profil img {
+    margin: 30px;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+.galeri {
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 30px;
+    text-align: center;
+    padding: 30px;
+}
+
+.kartu-aktivitas {
+    margin: 30px;
+    border: 2px;
+    padding: 50px;
+    background-color: black;
+    padding: 15px 30px;
+    border: 2px solid beige;
+    border-radius: 15px;
+    width: 300px;
+    content: normal;
+    color: white;
+}
+
+
